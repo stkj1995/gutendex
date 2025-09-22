@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="da">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project Gutenberg Books</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1>Project Gutenberg Books</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="books-list" aria-live="polite"></section>
+
+        <div class="controls">
+            <button id="load-more">Load more</button>
+            <p id="error" class="error" role="alert" hidden></p>
+        </div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
